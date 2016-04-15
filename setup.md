@@ -15,4 +15,4 @@ Agora vamos criar um usuário para utilizarmos na nossa aplicação PHP. Os coma
 
 `db.createUser({ user:"devuser", pwd:"devpass", roles: ["readWrite"] })`
 
-Para uma descrição completa do `db.createUser()` veja a [documentação completa](https://docs.mongodb.org/manual/reference/method/db.createUser/).
+Para uma descrição completa do `db.createUser()` veja a [documentação oficial](https://docs.mongodb.org/manual/reference/method/db.createUser/).
