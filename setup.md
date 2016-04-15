@@ -13,8 +13,6 @@ Depois de inicializar o mongod (executando o comando `mongod` à partir do workd
 
 Agora vamos criar um usuário para utilizarmos na nossa aplicação PHP. Os comandos são os seguintes:
 
-`use admin
-db.addUser('devuser', 'devpass')`
+`db.createUser({user:"devuser", pwd:"devpass", roles: ["readWrite"] })`
 
-https://docs.mongodb.org/manual/tutorial/create-users/
-
+Para uma descrição completa do `db.createUser()` veja a [documentação completa](https://docs.mongodb.org/manual/reference/method/db.createUser/).
