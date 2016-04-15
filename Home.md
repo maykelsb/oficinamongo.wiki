@@ -1,5 +1,5 @@
 # Oficina de PHP + MongoDB
 
-* Instalação
-* Configurações iniciais
-* Documentos
+* [Instalação](instalacao)
+* [Configurações iniciais](setup)
+* [Documentos](documentos)
