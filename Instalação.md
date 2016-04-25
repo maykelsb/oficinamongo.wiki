@@ -1,6 +1,6 @@
 # MongoDB
-Download: https://www.mongodb.org/downloads#production
-Observações: Colocar o diretório do MongoDB no PATH do windows. Ex: C:\Program Files\MongoDB\Server\3.2\bin
+Baixar a versão mais recente do MongoDB do [site oficial](https://www.mongodb.org/downloads#production) e proceder conforme instruções de instalação.
+Após finalizar a instalação, não se esqueça de adicionar a pasta bin ao PATH do seu SO. Ex: `C:\Program Files\MongoDB\Server\3.2\bin`.
 
 # php_mongo.[dll|so]
 Requisitos mínimos: PHP 5.5+
